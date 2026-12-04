@@ -7,7 +7,7 @@ export const LANDING_WHITE_SECTION_BG = "#ffffff";
 export const LANDING_TRY_FOR_FREE_HREF = "/signup";
 
 /** Sales / demo inquiries — mailto with pre-filled subject. */
-export const LANDING_CONTACT_EMAIL = "info@enscribe.online";
+export const LANDING_CONTACT_EMAIL = "admin@enscribe.online";
 
 export function landingContactMailto(subject) {
   const params = new URLSearchParams({ subject });
